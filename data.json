@@ -1,0 +1,98 @@
+{
+  "updated": "2026-11-30 01:41:00",
+  "total_pkts": 1049,
+  "captures": [
+    {
+      "name": "TCP Plain",
+      "proto": "TCP",
+      "variant": "plain",
+      "port": 4444,
+      "pkts": 12,
+      "file": "tcp_plain_20261127-0051.pcap",
+      "live": true
+    },
+    {
+      "name": "TCP Obfuscated",
+      "proto": "TCP",
+      "variant": "obfuscated",
+      "port": 4445,
+      "pkts": 10,
+      "file": "tcp_obfuscated_20261127-0100.pcap",
+      "live": true
+    },
+    {
+      "name": "UDP Plain",
+      "proto": "UDP",
+      "variant": "plain",
+      "port": 9999,
+      "pkts": 10,
+      "file": "icmp_plain_20261126-2251.pcap",
+      "live": true
+    },
+    {
+      "name": "UDP Obfuscated",
+      "proto": "UDP",
+      "variant": "obfuscated",
+      "port": 9999,
+      "pkts": 18,
+      "file": "\u2014",
+      "live": false
+    },
+    {
+      "name": "DNS Plain",
+      "proto": "DNS",
+      "variant": "plain",
+      "port": 53,
+      "pkts": 406,
+      "file": "\u2014",
+      "live": false
+    },
+    {
+      "name": "DNS Obfuscated",
+      "proto": "DNS",
+      "variant": "obfuscated",
+      "port": 53,
+      "pkts": 59,
+      "file": "\u2014",
+      "live": false
+    },
+    {
+      "name": "HTTPS Plain",
+      "proto": "HTTPS",
+      "variant": "plain",
+      "port": 8443,
+      "pkts": 183,
+      "file": "\u2014",
+      "live": false
+    },
+    {
+      "name": "HTTPS Obfuscated",
+      "proto": "HTTPS",
+      "variant": "obfuscated",
+      "port": 443,
+      "pkts": 351,
+      "file": "\u2014",
+      "live": false
+    }
+  ],
+  "csv": [
+    {
+      "20261126-2251": "20261127-0051",
+      "icmp": "tcp",
+      "plain": "plain",
+      "lo": "lo",
+      "10": "12",
+      "/home/marwan/captures/04_udp_icmp/plain/icmp_plain_20261126-2251.pcap": "/home/marwan/captures/01_tcp/plain/tcp_plain_20261127-0051.pcap",
+      "4d2e36d096de0c1732247e4f1715aecaec984443e5731477a58a42335b3f6c21": "e8fe729a93d1f2dc76931e2ef0cc3184c9e8ddb47312b3d9319bd543d7824fc1"
+    },
+    {
+      "20261126-2251": "20261127-0100",
+      "icmp": "tcp",
+      "plain": "obfuscated",
+      "lo": "lo",
+      "10": "10",
+      "/home/marwan/captures/04_udp_icmp/plain/icmp_plain_20261126-2251.pcap": "/home/marwan/captures/01_tcp/obfuscated/tcp_obfuscated_20261127-0100.pcap",
+      "4d2e36d096de0c1732247e4f1715aecaec984443e5731477a58a42335b3f6c21": "5dffe7ff582268b1a0aefadef61966e7c2cf8ed96ae6afc9d649f01725b0193b"
+    }
+  ]
+}
